@@ -1,16 +1,30 @@
 [
   {
+    "sourceEs": "El Pitazo",
+    "sourceEn": "El Pitazo",
+    "date": "2026-12-02",
+    "conf": "med",
+    "titleEs": "Chacao suspende las celebraciones navideñas por respeto a las víctimas del doble sismo",
+    "titleEn": "Chacao suspende las celebraciones navideñas por respeto a las víctimas del doble sismo",
+    "sumEs": "Cobertura de El Pitazo sobre el sismo. Lee la nota completa en la fuente original.",
+    "sumEn": "Coverage from El Pitazo about the earthquake. Read the full story at the original source.",
+    "areas": [],
+    "needsEs": [],
+    "needsEn": [],
+    "url": "https://elpitazo.net/regiones/chacao-suspende-las-celebraciones-navidenas-por-respeto-a-las-victimas-del-doble-sismo/"
+  },
+  {
     "sourceEs": "Runrun.es",
     "sourceEn": "Runrun.es",
-    "date": "2026-11-29",
+    "date": "2026-12-03",
     "conf": "med",
-    "titleEs": "Director general de la OMS detalla prioridades sanitarias en Venezuela",
-    "titleEn": "Director general de la OMS detalla prioridades sanitarias en Venezuela",
+    "titleEs": "Venezuela rumbo a 2027: tutelaje, transición y movilización social",
+    "titleEn": "Venezuela rumbo a 2027: tutelaje, transición y movilización social",
     "sumEs": "Cobertura de Runrun.es sobre el sismo. Lee la nota completa en la fuente original.",
     "sumEn": "Coverage from Runrun.es about the earthquake. Read the full story at the original source.",
     "areas": [],
     "needsEs": [],
     "needsEn": [],
-    "url": "https://runrun.es/noticias/626639/director-general-de-la-oms-detalla-prioridades-sanitarias-en-venezuela/"
+    "url": "https://runrun.es/inicio/626899/venezuela-rumbo-a-2027-tutelaje-transicion-y-movilizacion-social/"
   }
 ]

@@ -1,11 +1,20 @@
 [
   {
+    "source": "El Pitazo",
+    "section": "Venezuela",
+    "date": "2026-12-02",
+    "img": "https://elpitazo.net/wp-content/uploads/2026/12/chacao.jpg",
+    "titleEs": "Chacao suspende las celebraciones navideñas por respeto a las víctimas del doble sismo",
+    "titleEn": "Chacao suspende las celebraciones navideñas por respeto a las víctimas del doble sismo",
+    "url": "https://elpitazo.net/regiones/chacao-suspende-las-celebraciones-navidenas-por-respeto-a-las-victimas-del-doble-sismo/"
+  },
+  {
     "source": "Runrun.es",
     "section": "Venezuela",
-    "date": "2026-11-29",
-    "img": "https://runrun.es/wp-content/uploads/2026/11/Director-de-la-OMS-con-Delcy-Rodriguez.jpg",
-    "titleEs": "Director general de la OMS detalla prioridades sanitarias en Venezuela",
-    "titleEn": "Director general de la OMS detalla prioridades sanitarias en Venezuela",
-    "url": "https://runrun.es/noticias/626639/director-general-de-la-oms-detalla-prioridades-sanitarias-en-venezuela/"
+    "date": "2026-12-03",
+    "img": "https://runrun.es/wp-content/uploads/2026/12/MAgarita-Lopez-Maya.jpg",
+    "titleEs": "Venezuela rumbo a 2027: tutelaje, transición y movilización social",
+    "titleEn": "Venezuela rumbo a 2027: tutelaje, transición y movilización social",
+    "url": "https://runrun.es/inicio/626899/venezuela-rumbo-a-2027-tutelaje-transicion-y-movilizacion-social/"
   }
 ]

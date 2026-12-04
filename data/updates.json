@@ -1,30 +1,30 @@
 [
   {
-    "sourceEs": "El Pitazo",
-    "sourceEn": "El Pitazo",
-    "date": "2026-12-02",
-    "conf": "med",
-    "titleEs": "Chacao suspende las celebraciones navideñas por respeto a las víctimas del doble sismo",
-    "titleEn": "Chacao suspende las celebraciones navideñas por respeto a las víctimas del doble sismo",
-    "sumEs": "Cobertura de El Pitazo sobre el sismo. Lee la nota completa en la fuente original.",
-    "sumEn": "Coverage from El Pitazo about the earthquake. Read the full story at the original source.",
-    "areas": [],
-    "needsEs": [],
-    "needsEn": [],
-    "url": "https://elpitazo.net/regiones/chacao-suspende-las-celebraciones-navidenas-por-respeto-a-las-victimas-del-doble-sismo/"
-  },
-  {
-    "sourceEs": "Runrun.es",
-    "sourceEn": "Runrun.es",
+    "sourceEs": "Efecto Cocuyo",
+    "sourceEn": "Efecto Cocuyo",
     "date": "2026-12-03",
     "conf": "med",
-    "titleEs": "Venezuela rumbo a 2027: tutelaje, transición y movilización social",
-    "titleEn": "Venezuela rumbo a 2027: tutelaje, transición y movilización social",
-    "sumEs": "Cobertura de Runrun.es sobre el sismo. Lee la nota completa en la fuente original.",
-    "sumEn": "Coverage from Runrun.es about the earthquake. Read the full story at the original source.",
+    "titleEs": "Estiman en 21.945 millones de dólares las necesidades de recuperación tras sismos en Venezuela",
+    "titleEn": "Estiman en 21.945 millones de dólares las necesidades de recuperación tras sismos en Venezuela",
+    "sumEs": "Cobertura de Efecto Cocuyo sobre el sismo. Lee la nota completa en la fuente original.",
+    "sumEn": "Coverage from Efecto Cocuyo about the earthquake. Read the full story at the original source.",
     "areas": [],
     "needsEs": [],
     "needsEn": [],
-    "url": "https://runrun.es/inicio/626899/venezuela-rumbo-a-2027-tutelaje-transicion-y-movilizacion-social/"
+    "url": "https://efectococuyo.com/la-humanidad/estiman-en-21-945-millones-de-dolares-las-necesidades-de-recuperacion-tras-sismos-en-venezuela/"
+  },
+  {
+    "sourceEs": "Tal Cual",
+    "sourceEn": "Tal Cual",
+    "date": "2026-12-03",
+    "conf": "med",
+    "titleEs": "Estado fija en $21.945 millones el costo de levantar al país tras los sismos",
+    "titleEn": "Estado fija en $21.945 millones el costo de levantar al país tras los sismos",
+    "sumEs": "Cobertura de Tal Cual sobre el sismo. Lee la nota completa en la fuente original.",
+    "sumEn": "Coverage from Tal Cual about the earthquake. Read the full story at the original source.",
+    "areas": [],
+    "needsEs": [],
+    "needsEn": [],
+    "url": "https://talcualdigital.com/noticias/estado-fija-en-21-945-millones-el-costo-de-levantar-al-pais-tras-los-sismos/"
   }
 ]

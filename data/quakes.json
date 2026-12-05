@@ -1,5 +1,20 @@
 [
   {
+    "id": "fv-05-12-2026-13:33-9.69--73.21",
+    "time": "2026-12-05T17:33:00.000Z",
+    "mag": 3.3,
+    "depth": 106.8,
+    "lat": 9.69,
+    "lon": -73.21,
+    "place": "85 km al suroeste de Machiques",
+    "url": "http://www.funvisis.gob.ve/recientes.php",
+    "dyfi": null,
+    "alert": null,
+    "tsunami": false,
+    "status": null,
+    "source": "FUNVISIS"
+  },
+  {
     "id": "fv-05-12-2026-07:38-9.68--62.08",
     "time": "2026-12-05T11:38:00.000Z",
     "mag": 3.5,
@@ -7477,21 +7492,6 @@
     "lat": 12.87,
     "lon": -70.08,
     "place": "39 km al norte    de Aruba",
-    "url": "http://www.funvisis.gob.ve/recientes.php",
-    "dyfi": null,
-    "alert": null,
-    "tsunami": false,
-    "status": null,
-    "source": "FUNVISIS"
-  },
-  {
-    "id": "fv-17-10-2026-23:32-10.44--67.29",
-    "time": "2026-10-18T03:32:00.000Z",
-    "mag": 2.1,
-    "depth": 5,
-    "lat": 10.44,
-    "lon": -67.29,
-    "place": "23 km al norte    de La Victoria",
     "url": "http://www.funvisis.gob.ve/recientes.php",
     "dyfi": null,
     "alert": null,

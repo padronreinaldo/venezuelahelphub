@@ -1,30 +1,16 @@
 [
   {
-    "sourceEs": "Efecto Cocuyo",
-    "sourceEn": "Efecto Cocuyo",
-    "date": "2026-12-03",
+    "sourceEs": "El Pitazo",
+    "sourceEn": "El Pitazo",
+    "date": "2026-12-08",
     "conf": "med",
-    "titleEs": "Estiman en 21.945 millones de dólares las necesidades de recuperación tras sismos en Venezuela",
-    "titleEn": "Estiman en 21.945 millones de dólares las necesidades de recuperación tras sismos en Venezuela",
-    "sumEs": "Cobertura de Efecto Cocuyo sobre el sismo. Lee la nota completa en la fuente original.",
-    "sumEn": "Coverage from Efecto Cocuyo about the earthquake. Read the full story at the original source.",
+    "titleEs": "Terremotos | Sociedad civil varguense levanta propuesta para refundar La Guaira",
+    "titleEn": "Terremotos | Sociedad civil varguense levanta propuesta para refundar La Guaira",
+    "sumEs": "Cobertura de El Pitazo sobre el sismo. Lee la nota completa en la fuente original.",
+    "sumEn": "Coverage from El Pitazo about the earthquake. Read the full story at the original source.",
     "areas": [],
     "needsEs": [],
     "needsEn": [],
-    "url": "https://efectococuyo.com/la-humanidad/estiman-en-21-945-millones-de-dolares-las-necesidades-de-recuperacion-tras-sismos-en-venezuela/"
-  },
-  {
-    "sourceEs": "Tal Cual",
-    "sourceEn": "Tal Cual",
-    "date": "2026-12-03",
-    "conf": "med",
-    "titleEs": "Estado fija en $21.945 millones el costo de levantar al país tras los sismos",
-    "titleEn": "Estado fija en $21.945 millones el costo de levantar al país tras los sismos",
-    "sumEs": "Cobertura de Tal Cual sobre el sismo. Lee la nota completa en la fuente original.",
-    "sumEn": "Coverage from Tal Cual about the earthquake. Read the full story at the original source.",
-    "areas": [],
-    "needsEs": [],
-    "needsEn": [],
-    "url": "https://talcualdigital.com/noticias/estado-fija-en-21-945-millones-el-costo-de-levantar-al-pais-tras-los-sismos/"
+    "url": "https://elpitazo.net/gran-caracas-2/terremotos-sociedad-civil-varguense-levanta-propuesta-para-refundar-la-guaira/"
   }
 ]

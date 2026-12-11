@@ -1,16 +1,89 @@
 [
   {
+    "sourceEs": "USGS",
+    "sourceEn": "USGS",
+    "date": "2026-12-10",
+    "titleEs": "Sismo M4.6: 19 km ENE of Caraballeda, Venezuela",
+    "titleEn": "M4.6 earthquake: 19 km ENE of Caraballeda, Venezuela",
+    "sumEs": "El USGS reporta un sismo de magnitud 4.6. 19 km ENE of Caraballeda, Venezuela.",
+    "sumEn": "USGS reports a magnitude 4.6 earthquake. 19 km ENE of Caraballeda, Venezuela.",
+    "areas": [],
+    "needsEs": [
+      "Evaluación de daños"
+    ],
+    "needsEn": [
+      "Damage assessment"
+    ],
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhkr"
+  },
+  {
     "sourceEs": "El Pitazo",
     "sourceEn": "El Pitazo",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "conf": "med",
-    "titleEs": "Terremotos | Sociedad civil varguense levanta propuesta para refundar La Guaira",
-    "titleEn": "Terremotos | Sociedad civil varguense levanta propuesta para refundar La Guaira",
+    "titleEs": "Fuerte temblor en Caracas este #10Dic",
+    "titleEn": "Fuerte temblor en Caracas este #10Dic",
     "sumEs": "Cobertura de El Pitazo sobre el sismo. Lee la nota completa en la fuente original.",
     "sumEn": "Coverage from El Pitazo about the earthquake. Read the full story at the original source.",
     "areas": [],
     "needsEs": [],
     "needsEn": [],
-    "url": "https://elpitazo.net/gran-caracas-2/terremotos-sociedad-civil-varguense-levanta-propuesta-para-refundar-la-guaira/"
+    "url": "https://elpitazo.net/caracas/fuerte-temblor-en-caracas-este-10dic/"
+  },
+  {
+    "sourceEs": "Efecto Cocuyo",
+    "sourceEn": "Efecto Cocuyo",
+    "date": "2026-12-10",
+    "conf": "med",
+    "titleEs": "Sismo de magnitud 4,3 sacude Caracas y La Guaira este 10 de diciembre",
+    "titleEn": "Sismo de magnitud 4,3 sacude Caracas y La Guaira este 10 de diciembre",
+    "sumEs": "Cobertura de Efecto Cocuyo sobre el sismo. Lee la nota completa en la fuente original.",
+    "sumEn": "Coverage from Efecto Cocuyo about the earthquake. Read the full story at the original source.",
+    "areas": [],
+    "needsEs": [],
+    "needsEn": [],
+    "url": "https://efectococuyo.com/la-humanidad/sismo-de-magnitud-43-sacudio-caracas-y-la-guaira-este-10-de-diciembre/"
+  },
+  {
+    "sourceEs": "Runrun.es",
+    "sourceEn": "Runrun.es",
+    "date": "2026-12-11",
+    "conf": "med",
+    "titleEs": "El Mañanero del 11 de diciembre: un temblor que reavivó el miedo",
+    "titleEn": "El Mañanero del 11 de diciembre: un temblor que reavivó el miedo",
+    "sumEs": "Cobertura de Runrun.es sobre el sismo. Lee la nota completa en la fuente original.",
+    "sumEn": "Coverage from Runrun.es about the earthquake. Read the full story at the original source.",
+    "areas": [],
+    "needsEs": [],
+    "needsEn": [],
+    "url": "https://runrun.es/noticias/627485/el-mananero-del-11-de-diciembre-un-temblor-que-reavivo-el-miedo/"
+  },
+  {
+    "sourceEs": "Runrun.es",
+    "sourceEn": "Runrun.es",
+    "date": "2026-12-11",
+    "conf": "med",
+    "titleEs": "Sismo superficial de 4,3 revivió el temor en Caracas: expertos lo vinculan con doblete de junio",
+    "titleEn": "Sismo superficial de 4,3 revivió el temor en Caracas: expertos lo vinculan con doblete de junio",
+    "sumEs": "Cobertura de Runrun.es sobre el sismo. Lee la nota completa en la fuente original.",
+    "sumEn": "Coverage from Runrun.es about the earthquake. Read the full story at the original source.",
+    "areas": [],
+    "needsEs": [],
+    "needsEn": [],
+    "url": "https://runrun.es/noticias/627454/sismo-superficial-de-43-revivio-el-temor-en-caracas-expertos-lo-vinculan-con-doblete-de-junio/"
+  },
+  {
+    "sourceEs": "Runrun.es",
+    "sourceEn": "Runrun.es",
+    "date": "2026-12-11",
+    "conf": "med",
+    "titleEs": "Sin novedad en Caraballeda: rescatistas siguen las labores de búsqueda tras sismo de este #10Dic",
+    "titleEn": "Sin novedad en Caraballeda: rescatistas siguen las labores de búsqueda tras sismo de este #10Dic",
+    "sumEs": "Cobertura de Runrun.es sobre el sismo. Lee la nota completa en la fuente original.",
+    "sumEn": "Coverage from Runrun.es about the earthquake. Read the full story at the original source.",
+    "areas": [],
+    "needsEs": [],
+    "needsEn": [],
+    "url": "https://runrun.es/noticias/627444/sin-novedad-en-caraballeda-rescatistas-siguen-las-labores-de-busqueda-tras-sismo-de-este-10dic/"
   }
 ]

@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-10T19:58:28.280Z",
+  "updatedAt": "2026-12-11T10:01:35.333Z",
   "stats": {
-    "maxMagnitude": 4.4,
+    "maxMagnitude": 4.6,
     "aftershocks": 0,
     "deaths": 6509,
     "injured": 226696,
@@ -9,27 +9,27 @@
   },
   "prov": {
     "maxMagnitude": {
-      "seenAt": "2026-11-29T19:27:59.617Z",
+      "seenAt": "2026-12-11T10:01:35.333Z",
       "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucr4"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhkr"
     },
     "aftershocks": {
-      "seenAt": "2026-11-29T19:27:59.617Z",
+      "seenAt": "2026-12-11T10:01:35.333Z",
       "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucr4"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhkr"
     },
     "deaths": {
-      "seenAt": "2026-12-10T19:58:28.280Z",
+      "seenAt": "2026-12-11T10:01:35.333Z",
       "source": "ONU/OCHA · ref. internacional (Wikipedia EN)",
       "url": "https://en.wikipedia.org/wiki/2026_Venezuela_earthquakes"
     },
     "injured": {
-      "seenAt": "2026-12-10T19:58:28.280Z",
+      "seenAt": "2026-12-11T10:01:35.333Z",
       "source": "ONU/OCHA · ref. internacional (Wikipedia EN)",
       "url": "https://en.wikipedia.org/wiki/2026_Venezuela_earthquakes"
     },
     "missing": {
-      "seenAt": "2026-12-10T19:58:28.280Z",
+      "seenAt": "2026-12-11T10:01:35.333Z",
       "source": "ONU/OCHA · ref. internacional (Wikipedia EN)",
       "url": "https://en.wikipedia.org/wiki/2026_Venezuela_earthquakes"
     }
@@ -55,15 +55,15 @@
     }
   },
   "sources": {
-    "usgs": 0,
+    "usgs": 1,
     "reliefweb": 0,
-    "press": 0,
+    "press": 5,
     "wikipedia": 1,
     "funvisis": 20
   },
   "counts": {
-    "updates": 0,
-    "news": 0,
+    "updates": 6,
+    "news": 5,
     "quakes": 500
   }
 }

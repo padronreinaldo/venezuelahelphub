@@ -2,10 +2,46 @@
   {
     "source": "El Pitazo",
     "section": "Venezuela",
-    "date": "2026-12-08",
-    "img": "https://elpitazo.net/wp-content/uploads/2026/12/Red-de-Sobrevivientes-2-1024x618.jpg",
-    "titleEs": "Terremotos | Sociedad civil varguense levanta propuesta para refundar La Guaira",
-    "titleEn": "Terremotos | Sociedad civil varguense levanta propuesta para refundar La Guaira",
-    "url": "https://elpitazo.net/gran-caracas-2/terremotos-sociedad-civil-varguense-levanta-propuesta-para-refundar-la-guaira/"
+    "date": "2026-12-10",
+    "img": "https://elpitazo.net/wp-content/uploads/2026/09/sismos.jpg",
+    "titleEs": "Fuerte temblor en Caracas este #10Dic",
+    "titleEn": "Fuerte temblor en Caracas este #10Dic",
+    "url": "https://elpitazo.net/caracas/fuerte-temblor-en-caracas-este-10dic/"
+  },
+  {
+    "source": "Efecto Cocuyo",
+    "section": "Venezuela",
+    "date": "2026-12-10",
+    "img": "https://d29q9358y6twq3.cloudfront.net/wp-content/uploads/2026/12/10183227/1f6ff94036eca955c568ca9185a664fb4b3c347b-1024x683.jpg",
+    "titleEs": "Sismo de magnitud 4,3 sacude Caracas y La Guaira este 10 de diciembre",
+    "titleEn": "Sismo de magnitud 4,3 sacude Caracas y La Guaira este 10 de diciembre",
+    "url": "https://efectococuyo.com/la-humanidad/sismo-de-magnitud-43-sacudio-caracas-y-la-guaira-este-10-de-diciembre/"
+  },
+  {
+    "source": "Runrun.es",
+    "section": "Venezuela",
+    "date": "2026-12-11",
+    "img": "https://runrun.es/wp-content/uploads/2026/12/11mananero.png",
+    "titleEs": "El Mañanero del 11 de diciembre: un temblor que reavivó el miedo",
+    "titleEn": "El Mañanero del 11 de diciembre: un temblor que reavivó el miedo",
+    "url": "https://runrun.es/noticias/627485/el-mananero-del-11-de-diciembre-un-temblor-que-reavivo-el-miedo/"
+  },
+  {
+    "source": "Runrun.es",
+    "section": "Venezuela",
+    "date": "2026-12-11",
+    "img": "https://runrun.es/wp-content/uploads/2026/12/sismocaracas.png",
+    "titleEs": "Sismo superficial de 4,3 revivió el temor en Caracas: expertos lo vinculan con doblete de junio",
+    "titleEn": "Sismo superficial de 4,3 revivió el temor en Caracas: expertos lo vinculan con doblete de junio",
+    "url": "https://runrun.es/noticias/627454/sismo-superficial-de-43-revivio-el-temor-en-caracas-expertos-lo-vinculan-con-doblete-de-junio/"
+  },
+  {
+    "source": "Runrun.es",
+    "section": "Venezuela",
+    "date": "2026-12-11",
+    "img": "https://runrun.es/wp-content/uploads/2026/12/Rescatistas-ciudadanos-de-La-Guaira-reportan-continuar-con-sus-actividades-tras-el-sismo-del-10Dic.png",
+    "titleEs": "Sin novedad en Caraballeda: rescatistas siguen las labores de búsqueda tras sismo de este #10Dic",
+    "titleEn": "Sin novedad en Caraballeda: rescatistas siguen las labores de búsqueda tras sismo de este #10Dic",
+    "url": "https://runrun.es/noticias/627444/sin-novedad-en-caraballeda-rescatistas-siguen-las-labores-de-busqueda-tras-sismo-de-este-10dic/"
   }
 ]

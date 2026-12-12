@@ -17,34 +17,6 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhkr"
   },
   {
-    "sourceEs": "Tal Cual",
-    "sourceEn": "Tal Cual",
-    "date": "2026-12-11",
-    "conf": "med",
-    "titleEs": "Levantemos la casa: cantar también es una forma de reconstruir",
-    "titleEn": "Levantemos la casa: cantar también es una forma de reconstruir",
-    "sumEs": "Cobertura de Tal Cual sobre el sismo. Lee la nota completa en la fuente original.",
-    "sumEn": "Coverage from Tal Cual about the earthquake. Read the full story at the original source.",
-    "areas": [],
-    "needsEs": [],
-    "needsEn": [],
-    "url": "https://talcualdigital.com/noticias/levantemos-la-casa-cantar-tambien-es-una-forma-de-reconstruir/"
-  },
-  {
-    "sourceEs": "Tal Cual",
-    "sourceEn": "Tal Cual",
-    "date": "2026-12-11",
-    "conf": "med",
-    "titleEs": "Carencias de la protección social post terremotos, por Marino J. González R.",
-    "titleEn": "Carencias de la protección social post terremotos, por Marino J. González R.",
-    "sumEs": "Cobertura de Tal Cual sobre el sismo. Lee la nota completa en la fuente original.",
-    "sumEn": "Coverage from Tal Cual about the earthquake. Read the full story at the original source.",
-    "areas": [],
-    "needsEs": [],
-    "needsEn": [],
-    "url": "https://talcualdigital.com/opinion/carencias-de-la-proteccion-social-post-terremotos-por-marino-j-gonzalez-r/"
-  },
-  {
     "sourceEs": "Runrun.es",
     "sourceEn": "Runrun.es",
     "date": "2026-12-11",
@@ -57,19 +29,5 @@
     "needsEs": [],
     "needsEn": [],
     "url": "https://runrun.es/noticias/627526/plataforma-de-organizaciones-de-personas-con-discapacidad-denuncia-escasez-de-insumos-en-campamentos-transitorios-de-la-guaira/"
-  },
-  {
-    "sourceEs": "Runrun.es",
-    "sourceEn": "Runrun.es",
-    "date": "2026-12-11",
-    "conf": "med",
-    "titleEs": "El Mañanero del 11 de diciembre: un temblor que reavivó el miedo",
-    "titleEn": "El Mañanero del 11 de diciembre: un temblor que reavivó el miedo",
-    "sumEs": "Cobertura de Runrun.es sobre el sismo. Lee la nota completa en la fuente original.",
-    "sumEn": "Coverage from Runrun.es about the earthquake. Read the full story at the original source.",
-    "areas": [],
-    "needsEs": [],
-    "needsEn": [],
-    "url": "https://runrun.es/noticias/627485/el-mananero-del-11-de-diciembre-un-temblor-que-reavivo-el-miedo/"
   }
 ]

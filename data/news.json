@@ -1,47 +1,38 @@
 [
   {
-    "source": "El Pitazo",
+    "source": "Tal Cual",
     "section": "Venezuela",
-    "date": "2026-12-10",
-    "img": "https://elpitazo.net/wp-content/uploads/2026/09/sismos.jpg",
-    "titleEs": "Fuerte temblor en Caracas este #10Dic",
-    "titleEn": "Fuerte temblor en Caracas este #10Dic",
-    "url": "https://elpitazo.net/caracas/fuerte-temblor-en-caracas-este-10dic/"
+    "date": "2026-12-11",
+    "img": "https://talcualdigital.com/wp-content/uploads/2026/12/Levantemos-la-casa-Victor-Amaya-Gustavo-Guerrero-Laura-Itendehui-4.jpg",
+    "titleEs": "Levantemos la casa: cantar también es una forma de reconstruir",
+    "titleEn": "Levantemos la casa: cantar también es una forma de reconstruir",
+    "url": "https://talcualdigital.com/noticias/levantemos-la-casa-cantar-tambien-es-una-forma-de-reconstruir/"
   },
   {
-    "source": "Efecto Cocuyo",
+    "source": "Tal Cual",
     "section": "Venezuela",
-    "date": "2026-12-10",
-    "img": "https://d29q9358y6twq3.cloudfront.net/wp-content/uploads/2026/12/10183227/1f6ff94036eca955c568ca9185a664fb4b3c347b-1024x683.jpg",
-    "titleEs": "Sismo de magnitud 4,3 sacude Caracas y La Guaira este 10 de diciembre",
-    "titleEn": "Sismo de magnitud 4,3 sacude Caracas y La Guaira este 10 de diciembre",
-    "url": "https://efectococuyo.com/la-humanidad/sismo-de-magnitud-43-sacudio-caracas-y-la-guaira-este-10-de-diciembre/"
+    "date": "2026-12-11",
+    "img": "https://talcualdigital.com/wp-content/uploads/2026/12/Informe.jpg",
+    "titleEs": "Carencias de la protección social post terremotos, por Marino J. González R.",
+    "titleEn": "Carencias de la protección social post terremotos, por Marino J. González R.",
+    "url": "https://talcualdigital.com/opinion/carencias-de-la-proteccion-social-post-terremotos-por-marino-j-gonzalez-r/"
   },
   {
     "source": "Runrun.es",
     "section": "Venezuela",
     "date": "2026-12-11",
-    "img": "https://runrun.es/wp-content/uploads/2026/12/11mananero.png",
+    "img": "",
+    "titleEs": "Plataforma de Organizaciones de Personas con Discapacidad denuncia escasez de insumos en campamentos transitorios de La Guaira",
+    "titleEn": "Plataforma de Organizaciones de Personas con Discapacidad denuncia escasez de insumos en campamentos transitorios de La Guaira",
+    "url": "https://runrun.es/noticias/627526/plataforma-de-organizaciones-de-personas-con-discapacidad-denuncia-escasez-de-insumos-en-campamentos-transitorios-de-la-guaira/"
+  },
+  {
+    "source": "Runrun.es",
+    "section": "Venezuela",
+    "date": "2026-12-11",
+    "img": "",
     "titleEs": "El Mañanero del 11 de diciembre: un temblor que reavivó el miedo",
     "titleEn": "El Mañanero del 11 de diciembre: un temblor que reavivó el miedo",
     "url": "https://runrun.es/noticias/627485/el-mananero-del-11-de-diciembre-un-temblor-que-reavivo-el-miedo/"
-  },
-  {
-    "source": "Runrun.es",
-    "section": "Venezuela",
-    "date": "2026-12-11",
-    "img": "https://runrun.es/wp-content/uploads/2026/12/sismocaracas.png",
-    "titleEs": "Sismo superficial de 4,3 revivió el temor en Caracas: expertos lo vinculan con doblete de junio",
-    "titleEn": "Sismo superficial de 4,3 revivió el temor en Caracas: expertos lo vinculan con doblete de junio",
-    "url": "https://runrun.es/noticias/627454/sismo-superficial-de-43-revivio-el-temor-en-caracas-expertos-lo-vinculan-con-doblete-de-junio/"
-  },
-  {
-    "source": "Runrun.es",
-    "section": "Venezuela",
-    "date": "2026-12-11",
-    "img": "https://runrun.es/wp-content/uploads/2026/12/Rescatistas-ciudadanos-de-La-Guaira-reportan-continuar-con-sus-actividades-tras-el-sismo-del-10Dic.png",
-    "titleEs": "Sin novedad en Caraballeda: rescatistas siguen las labores de búsqueda tras sismo de este #10Dic",
-    "titleEn": "Sin novedad en Caraballeda: rescatistas siguen las labores de búsqueda tras sismo de este #10Dic",
-    "url": "https://runrun.es/noticias/627444/sin-novedad-en-caraballeda-rescatistas-siguen-las-labores-de-busqueda-tras-sismo-de-este-10dic/"
   }
 ]

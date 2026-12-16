@@ -1,5 +1,20 @@
 [
   {
+    "id": "fv-16-12-2026-17:04-10.19--66.73",
+    "time": "2026-12-16T21:04:00.000Z",
+    "mag": 2,
+    "depth": 22.4,
+    "lat": 10.19,
+    "lon": -66.73,
+    "place": "17 km al este     de Cua",
+    "url": "http://www.funvisis.gob.ve/recientes.php",
+    "dyfi": null,
+    "alert": null,
+    "tsunami": false,
+    "status": null,
+    "source": "FUNVISIS"
+  },
+  {
     "id": "fv-16-12-2026-10:05-9.88--70.76",
     "time": "2026-12-16T14:05:00.000Z",
     "mag": 2,
@@ -7477,21 +7492,6 @@
     "lat": 10.72,
     "lon": -62.07,
     "place": "16 km al oeste    de Macuro",
-    "url": "http://www.funvisis.gob.ve/recientes.php",
-    "dyfi": null,
-    "alert": null,
-    "tsunami": false,
-    "status": null,
-    "source": "FUNVISIS"
-  },
-  {
-    "id": "fv-31-10-2026-22:11-11--62.2",
-    "time": "2026-11-01T02:11:00.000Z",
-    "mag": 3.3,
-    "depth": 16.8,
-    "lat": 11,
-    "lon": -62.2,
-    "place": "39 km al norte    de Guiria",
     "url": "http://www.funvisis.gob.ve/recientes.php",
     "dyfi": null,
     "alert": null,

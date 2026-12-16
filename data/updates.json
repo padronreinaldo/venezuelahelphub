@@ -1,19 +1,16 @@
 [
   {
-    "sourceEs": "USGS",
-    "sourceEn": "USGS",
-    "date": "2026-12-10",
-    "titleEs": "Sismo M4.6: 19 km ENE of Caraballeda, Venezuela",
-    "titleEn": "M4.6 earthquake: 19 km ENE of Caraballeda, Venezuela",
-    "sumEs": "El USGS reporta un sismo de magnitud 4.6. 19 km ENE of Caraballeda, Venezuela.",
-    "sumEn": "USGS reports a magnitude 4.6 earthquake. 19 km ENE of Caraballeda, Venezuela.",
+    "sourceEs": "El Pitazo",
+    "sourceEn": "El Pitazo",
+    "date": "2026-12-16",
+    "conf": "med",
+    "titleEs": "27 años del deslave: Obras de mitigación de riesgo en Vargas pierden capacidad de respuesta tras los terremotos",
+    "titleEn": "27 años del deslave: Obras de mitigación de riesgo en Vargas pierden capacidad de respuesta tras los terremotos",
+    "sumEs": "Cobertura de El Pitazo sobre el sismo. Lee la nota completa en la fuente original.",
+    "sumEn": "Coverage from El Pitazo about the earthquake. Read the full story at the original source.",
     "areas": [],
-    "needsEs": [
-      "Evaluación de daños"
-    ],
-    "needsEn": [
-      "Damage assessment"
-    ],
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhkr"
+    "needsEs": [],
+    "needsEn": [],
+    "url": "https://elpitazo.net/reportajes/a-27-anos-del-deslave-obras-de-mitigacion-de-riesgo-en-vargas-pierden-capacidad-de-respuesta-tras-los-terremotos/"
   }
 ]

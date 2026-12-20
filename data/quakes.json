@@ -1,5 +1,20 @@
 [
   {
+    "id": "fv-20-12-2026-10:11-10.45--69.4",
+    "time": "2026-12-20T14:11:00.000Z",
+    "mag": 1.9,
+    "depth": 2,
+    "lat": 10.45,
+    "lon": -69.4,
+    "place": "36 km al sureste  de Siquisique",
+    "url": "http://www.funvisis.gob.ve/recientes.php",
+    "dyfi": null,
+    "alert": null,
+    "tsunami": false,
+    "status": null,
+    "source": "FUNVISIS"
+  },
+  {
     "id": "fv-20-12-2026-06:42-7.05--71.9",
     "time": "2026-12-20T10:42:00.000Z",
     "mag": 2.3,
@@ -7477,21 +7492,6 @@
     "lat": 10.91,
     "lon": -62.07,
     "place": "30 km al noroeste de Macuro",
-    "url": "http://www.funvisis.gob.ve/recientes.php",
-    "dyfi": null,
-    "alert": null,
-    "tsunami": false,
-    "status": null,
-    "source": "FUNVISIS"
-  },
-  {
-    "id": "fv-05-11-2026-06:52-10.36--68.43",
-    "time": "2026-11-05T10:52:00.000Z",
-    "mag": 2.4,
-    "depth": 16.3,
-    "lat": 10.36,
-    "lon": -68.43,
-    "place": "35 km al este     de San Felipe",
     "url": "http://www.funvisis.gob.ve/recientes.php",
     "dyfi": null,
     "alert": null,

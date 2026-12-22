@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T23:46:12.978Z",
+  "updatedAt": "2026-12-22T05:19:17.547Z",
   "stats": {
     "maxMagnitude": 4.6,
     "aftershocks": 0,
@@ -19,17 +19,17 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhkr"
     },
     "deaths": {
-      "seenAt": "2026-12-21T23:46:12.978Z",
+      "seenAt": "2026-12-22T05:19:17.547Z",
       "source": "ONU/OCHA · ref. internacional (Wikipedia EN)",
       "url": "https://en.wikipedia.org/wiki/2026_Venezuela_earthquakes"
     },
     "injured": {
-      "seenAt": "2026-12-21T23:46:12.978Z",
+      "seenAt": "2026-12-22T05:19:17.547Z",
       "source": "ONU/OCHA · ref. internacional (Wikipedia EN)",
       "url": "https://en.wikipedia.org/wiki/2026_Venezuela_earthquakes"
     },
     "missing": {
-      "seenAt": "2026-12-21T23:46:12.978Z",
+      "seenAt": "2026-12-22T05:19:17.547Z",
       "source": "ONU/OCHA · ref. internacional (Wikipedia EN)",
       "url": "https://en.wikipedia.org/wiki/2026_Venezuela_earthquakes"
     }
@@ -57,13 +57,13 @@
   "sources": {
     "usgs": 0,
     "reliefweb": 0,
-    "press": 0,
+    "press": 1,
     "wikipedia": 1,
     "funvisis": 20
   },
   "counts": {
-    "updates": 0,
-    "news": 0,
+    "updates": 1,
+    "news": 1,
     "quakes": 500
   }
 }

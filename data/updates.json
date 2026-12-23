@@ -1,16 +1,44 @@
 [
   {
-    "sourceEs": "El Pitazo",
-    "sourceEn": "El Pitazo",
-    "date": "2026-12-22",
+    "sourceEs": "Tal Cual",
+    "sourceEn": "Tal Cual",
+    "date": "2026-12-23",
     "conf": "med",
-    "titleEs": "Bono de hasta 440 dólares para damnificados por los terremotos: está activo desde este 21 de diciembre",
-    "titleEn": "Bono de hasta 440 dólares para damnificados por los terremotos: está activo desde este 21 de diciembre",
-    "sumEs": "Cobertura de El Pitazo sobre el sismo. Lee la nota completa en la fuente original.",
-    "sumEn": "Coverage from El Pitazo about the earthquake. Read the full story at the original source.",
+    "titleEs": "«Es una necesidad encontrarlos vivos o fallecidos»: la búsqueda por los desaparecidos",
+    "titleEn": "«Es una necesidad encontrarlos vivos o fallecidos»: la búsqueda por los desaparecidos",
+    "sumEs": "Cobertura de Tal Cual sobre el sismo. Lee la nota completa en la fuente original.",
+    "sumEn": "Coverage from Tal Cual about the earthquake. Read the full story at the original source.",
     "areas": [],
     "needsEs": [],
     "needsEn": [],
-    "url": "https://elpitazo.net/economia/bono-de-hasta-440-dolares-para-damnificados-por-los-terremotos-esta-activo-desde-este-21-de-diciembre/"
+    "url": "https://talcualdigital.com/a-fondo/es-una-necesidad-encontrarlos-vivos-o-fallecidos-la-busqueda-por-los-desaparecidos/"
+  },
+  {
+    "sourceEs": "Tal Cual",
+    "sourceEn": "Tal Cual",
+    "date": "2026-12-22",
+    "conf": "med",
+    "titleEs": "Reubican en Ciudad Caribia a 20 familias afectadas por incendio en campamento de La Guaira",
+    "titleEn": "Reubican en Ciudad Caribia a 20 familias afectadas por incendio en campamento de La Guaira",
+    "sumEs": "Cobertura de Tal Cual sobre el sismo. Lee la nota completa en la fuente original.",
+    "sumEn": "Coverage from Tal Cual about the earthquake. Read the full story at the original source.",
+    "areas": [],
+    "needsEs": [],
+    "needsEn": [],
+    "url": "https://talcualdigital.com/noticias/reubican-en-ciudad-caribia-a-20-familias-afectadas-por-incendio-en-campamento-de-la-guaira/"
+  },
+  {
+    "sourceEs": "Runrun.es",
+    "sourceEn": "Runrun.es",
+    "date": "2026-12-23",
+    "conf": "med",
+    "titleEs": "Identidades contra el olvido: La Guaira sigue buscando nombrar a sus fallecidos y honrar sus memorias",
+    "titleEn": "Identidades contra el olvido: La Guaira sigue buscando nombrar a sus fallecidos y honrar sus memorias",
+    "sumEs": "Cobertura de Runrun.es sobre el sismo. Lee la nota completa en la fuente original.",
+    "sumEn": "Coverage from Runrun.es about the earthquake. Read the full story at the original source.",
+    "areas": [],
+    "needsEs": [],
+    "needsEn": [],
+    "url": "https://runrun.es/noticias/628418/identidades-contra-el-olvido-la-guaira-sigue-buscando-nombrar-a-sus-fallecidos-y-honrar-sus-memorias/"
   }
 ]

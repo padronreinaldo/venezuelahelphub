@@ -1,11 +1,29 @@
 [
   {
-    "source": "El Pitazo",
+    "source": "Tal Cual",
+    "section": "Venezuela",
+    "date": "2026-12-23",
+    "img": "https://talcualdigital.com/wp-content/uploads/2026/12/ninos-y-ninas-desaparecidos-La-Guaira.jpg",
+    "titleEs": "«Es una necesidad encontrarlos vivos o fallecidos»: la búsqueda por los desaparecidos",
+    "titleEn": "«Es una necesidad encontrarlos vivos o fallecidos»: la búsqueda por los desaparecidos",
+    "url": "https://talcualdigital.com/a-fondo/es-una-necesidad-encontrarlos-vivos-o-fallecidos-la-busqueda-por-los-desaparecidos/"
+  },
+  {
+    "source": "Tal Cual",
     "section": "Venezuela",
     "date": "2026-12-22",
-    "img": "https://elpitazo.net/wp-content/uploads/2026/12/Bono1.jpg",
-    "titleEs": "Bono de hasta 440 dólares para damnificados por los terremotos: está activo desde este 21 de diciembre",
-    "titleEn": "Bono de hasta 440 dólares para damnificados por los terremotos: está activo desde este 21 de diciembre",
-    "url": "https://elpitazo.net/economia/bono-de-hasta-440-dolares-para-damnificados-por-los-terremotos-esta-activo-desde-este-21-de-diciembre/"
+    "img": "https://talcualdigital.com/wp-content/uploads/2026/08/ciudad-caribia_campamento-transitorio.png",
+    "titleEs": "Reubican en Ciudad Caribia a 20 familias afectadas por incendio en campamento de La Guaira",
+    "titleEn": "Reubican en Ciudad Caribia a 20 familias afectadas por incendio en campamento de La Guaira",
+    "url": "https://talcualdigital.com/noticias/reubican-en-ciudad-caribia-a-20-familias-afectadas-por-incendio-en-campamento-de-la-guaira/"
+  },
+  {
+    "source": "Runrun.es",
+    "section": "Venezuela",
+    "date": "2026-12-23",
+    "img": "https://runrun.es/wp-content/uploads/2026/12/Identidades-contra-el-Olvido.-Monitor-de-Victimas.-Terremotos-Venezuela.png",
+    "titleEs": "Identidades contra el olvido: La Guaira sigue buscando nombrar a sus fallecidos y honrar sus memorias",
+    "titleEn": "Identidades contra el olvido: La Guaira sigue buscando nombrar a sus fallecidos y honrar sus memorias",
+    "url": "https://runrun.es/noticias/628418/identidades-contra-el-olvido-la-guaira-sigue-buscando-nombrar-a-sus-fallecidos-y-honrar-sus-memorias/"
   }
 ]

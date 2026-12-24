@@ -28,17 +28,31 @@
     "url": "https://elpitazo.net/alianzas/transformar-el-dolor-en-servicio-la-historia-de-tres-madres-que-perdieron-a-sus-hijos-a-seis-meses-del-doble-terremoto/"
   },
   {
-    "sourceEs": "Runrun.es",
-    "sourceEn": "Runrun.es",
-    "date": "2026-12-23",
+    "sourceEs": "Efecto Cocuyo",
+    "sourceEn": "Efecto Cocuyo",
+    "date": "2026-12-24",
     "conf": "med",
-    "titleEs": "Identidades contra el olvido: La Guaira sigue buscando nombrar a sus fallecidos y honrar sus memorias",
-    "titleEn": "Identidades contra el olvido: La Guaira sigue buscando nombrar a sus fallecidos y honrar sus memorias",
-    "sumEs": "Cobertura de Runrun.es sobre el sismo. Lee la nota completa en la fuente original.",
-    "sumEn": "Coverage from Runrun.es about the earthquake. Read the full story at the original source.",
+    "titleEs": "La resistencia de Residencias Caribe: seis meses bajo los escombros para rescatar el último cuerpo",
+    "titleEn": "La resistencia de Residencias Caribe: seis meses bajo los escombros para rescatar el último cuerpo",
+    "sumEs": "Cobertura de Efecto Cocuyo sobre el sismo. Lee la nota completa en la fuente original.",
+    "sumEn": "Coverage from Efecto Cocuyo about the earthquake. Read the full story at the original source.",
     "areas": [],
     "needsEs": [],
     "needsEn": [],
-    "url": "https://runrun.es/noticias/628418/identidades-contra-el-olvido-la-guaira-sigue-buscando-nombrar-a-sus-fallecidos-y-honrar-sus-memorias/"
+    "url": "https://efectococuyo.com/la-humanidad/la-resistencia-de-residencias-caribe-seis-meses-bajo-los-escombros-para-rescatar-el-ultimo-cuerpo/"
+  },
+  {
+    "sourceEs": "Efecto Cocuyo",
+    "sourceEn": "Efecto Cocuyo",
+    "date": "2026-12-23",
+    "conf": "med",
+    "titleEs": "Miranda Center for Democracy denuncia muertos sin contar y fondos opacos a seis meses de los terremotos",
+    "titleEn": "Miranda Center for Democracy denuncia muertos sin contar y fondos opacos a seis meses de los terremotos",
+    "sumEs": "Cobertura de Efecto Cocuyo sobre el sismo. Lee la nota completa en la fuente original.",
+    "sumEn": "Coverage from Efecto Cocuyo about the earthquake. Read the full story at the original source.",
+    "areas": [],
+    "needsEs": [],
+    "needsEn": [],
+    "url": "https://efectococuyo.com/la-humanidad/miranda-center-for-democracy-denuncia-muertos-sin-contar-y-fondos-opacos-a-seis-meses-de-los-terremotos/"
   }
 ]

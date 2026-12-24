@@ -1,5 +1,20 @@
 [
   {
+    "id": "fv-24-12-2026-14:47-11.7--66.04",
+    "time": "2026-12-24T18:47:00.000Z",
+    "mag": 2.9,
+    "depth": 22.2,
+    "lat": 11.7,
+    "lon": -66.04,
+    "place": "81 km al este     de Isla los Roques",
+    "url": "http://www.funvisis.gob.ve/recientes.php",
+    "dyfi": null,
+    "alert": null,
+    "tsunami": false,
+    "status": null,
+    "source": "FUNVISIS"
+  },
+  {
     "id": "fv-24-12-2026-08:30-10.19--67.34",
     "time": "2026-12-24T12:30:00.000Z",
     "mag": 1.7,
@@ -7477,21 +7492,6 @@
     "lat": 6.73,
     "lon": -72.98,
     "place": "45 km al sureste  de Bucaramanga",
-    "url": "http://www.funvisis.gob.ve/recientes.php",
-    "dyfi": null,
-    "alert": null,
-    "tsunami": false,
-    "status": null,
-    "source": "FUNVISIS"
-  },
-  {
-    "id": "fv-09-11-2026-21:33-10.64--62.6",
-    "time": "2026-11-10T01:33:00.000Z",
-    "mag": 3,
-    "depth": 34.4,
-    "lat": 10.64,
-    "lon": -62.6,
-    "place": "8 km al noroeste de Irapa",
     "url": "http://www.funvisis.gob.ve/recientes.php",
     "dyfi": null,
     "alert": null,

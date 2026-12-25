@@ -1,5 +1,47 @@
 [
   {
+    "sourceEs": "El Pitazo",
+    "sourceEn": "El Pitazo",
+    "date": "2026-12-25",
+    "conf": "med",
+    "titleEs": "Venezolanos honran en Nochebuena a víctimas de los terremotos en La Guaira",
+    "titleEn": "Venezolanos honran en Nochebuena a víctimas de los terremotos en La Guaira",
+    "sumEs": "Cobertura de El Pitazo sobre el sismo. Lee la nota completa en la fuente original.",
+    "sumEn": "Coverage from El Pitazo about the earthquake. Read the full story at the original source.",
+    "areas": [],
+    "needsEs": [],
+    "needsEn": [],
+    "url": "https://elpitazo.net/gran-caracas-2/venezolanos-honran-en-nochebuena-a-victimas-de-los-terremotos-en-la-guaira/"
+  },
+  {
+    "sourceEs": "El Pitazo",
+    "sourceEn": "El Pitazo",
+    "date": "2026-12-24",
+    "conf": "med",
+    "titleEs": "Ministerio de Interior y Justicia confirma implosión de residencias Costabella en Caraballeda para el #28Dic",
+    "titleEn": "Ministerio de Interior y Justicia confirma implosión de residencias Costabella en Caraballeda para el #28Dic",
+    "sumEs": "Cobertura de El Pitazo sobre el sismo. Lee la nota completa en la fuente original.",
+    "sumEn": "Coverage from El Pitazo about the earthquake. Read the full story at the original source.",
+    "areas": [],
+    "needsEs": [],
+    "needsEn": [],
+    "url": "https://elpitazo.net/regiones/ministerio-de-interior-y-justicia-confirma-implosion-de-residencias-costabella-en-caraballeda-para-el-28dic/"
+  },
+  {
+    "sourceEs": "Efecto Cocuyo",
+    "sourceEn": "Efecto Cocuyo",
+    "date": "2026-12-25",
+    "conf": "med",
+    "titleEs": "Venezolanos honran en Nochebuena a víctimas de los sismos en devastada región de La Guaira",
+    "titleEn": "Venezolanos honran en Nochebuena a víctimas de los sismos en devastada región de La Guaira",
+    "sumEs": "Cobertura de Efecto Cocuyo sobre el sismo. Lee la nota completa en la fuente original.",
+    "sumEn": "Coverage from Efecto Cocuyo about the earthquake. Read the full story at the original source.",
+    "areas": [],
+    "needsEs": [],
+    "needsEn": [],
+    "url": "https://efectococuyo.com/la-humanidad/venezolanos-honran-nochebuena-victimas-doble-terromoto/"
+  },
+  {
     "sourceEs": "Efecto Cocuyo",
     "sourceEn": "Efecto Cocuyo",
     "date": "2026-12-24",
@@ -12,19 +54,5 @@
     "needsEs": [],
     "needsEn": [],
     "url": "https://efectococuyo.com/la-humanidad/la-resistencia-de-residencias-caribe-seis-meses-bajo-los-escombros-para-rescatar-el-ultimo-cuerpo/"
-  },
-  {
-    "sourceEs": "Tal Cual",
-    "sourceEn": "Tal Cual",
-    "date": "2026-12-24",
-    "conf": "med",
-    "titleEs": "«El terremoto vive en mí»: el duelo abierto de los desplazados de La Guaira en Navidad",
-    "titleEn": "«El terremoto vive en mí»: el duelo abierto de los desplazados de La Guaira en Navidad",
-    "sumEs": "Cobertura de Tal Cual sobre el sismo. Lee la nota completa en la fuente original.",
-    "sumEn": "Coverage from Tal Cual about the earthquake. Read the full story at the original source.",
-    "areas": [],
-    "needsEs": [],
-    "needsEn": [],
-    "url": "https://talcualdigital.com/a-fondo/el-terremoto-vive-en-mi-el-duelo-abierto-de-los-desplazados-de-la-guaira-en-navidad/"
   }
 ]

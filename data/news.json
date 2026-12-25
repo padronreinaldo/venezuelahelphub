@@ -1,5 +1,32 @@
 [
   {
+    "source": "El Pitazo",
+    "section": "Venezuela",
+    "date": "2026-12-25",
+    "img": "https://elpitazo.net/wp-content/uploads/2026/12/0be1d18f1dccfa903f0486e0951324ab3d7b1404m.jpg",
+    "titleEs": "Venezolanos honran en Nochebuena a víctimas de los terremotos en La Guaira",
+    "titleEn": "Venezolanos honran en Nochebuena a víctimas de los terremotos en La Guaira",
+    "url": "https://elpitazo.net/gran-caracas-2/venezolanos-honran-en-nochebuena-a-victimas-de-los-terremotos-en-la-guaira/"
+  },
+  {
+    "source": "El Pitazo",
+    "section": "Venezuela",
+    "date": "2026-12-24",
+    "img": "https://elpitazo.net/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-4.51.32-PM-1-1024x768.jpeg",
+    "titleEs": "Ministerio de Interior y Justicia confirma implosión de residencias Costabella en Caraballeda para el #28Dic",
+    "titleEn": "Ministerio de Interior y Justicia confirma implosión de residencias Costabella en Caraballeda para el #28Dic",
+    "url": "https://elpitazo.net/regiones/ministerio-de-interior-y-justicia-confirma-implosion-de-residencias-costabella-en-caraballeda-para-el-28dic/"
+  },
+  {
+    "source": "Efecto Cocuyo",
+    "section": "Venezuela",
+    "date": "2026-12-25",
+    "img": "https://d29q9358y6twq3.cloudfront.net/wp-content/uploads/2026/12/25050925/47d03d020ac205d6b869ca57553d142f26b7bcf1w-1024x683.jpg",
+    "titleEs": "Venezolanos honran en Nochebuena a víctimas de los sismos en devastada región de La Guaira",
+    "titleEn": "Venezolanos honran en Nochebuena a víctimas de los sismos en devastada región de La Guaira",
+    "url": "https://efectococuyo.com/la-humanidad/venezolanos-honran-nochebuena-victimas-doble-terromoto/"
+  },
+  {
     "source": "Efecto Cocuyo",
     "section": "Venezuela",
     "date": "2026-12-24",
@@ -7,14 +34,5 @@
     "titleEs": "La resistencia de Residencias Caribe: seis meses bajo los escombros para rescatar el último cuerpo",
     "titleEn": "La resistencia de Residencias Caribe: seis meses bajo los escombros para rescatar el último cuerpo",
     "url": "https://efectococuyo.com/la-humanidad/la-resistencia-de-residencias-caribe-seis-meses-bajo-los-escombros-para-rescatar-el-ultimo-cuerpo/"
-  },
-  {
-    "source": "Tal Cual",
-    "section": "Venezuela",
-    "date": "2026-12-24",
-    "img": "https://talcualdigital.com/wp-content/uploads/2026/12/monagas.jpg",
-    "titleEs": "«El terremoto vive en mí»: el duelo abierto de los desplazados de La Guaira en Navidad",
-    "titleEn": "«El terremoto vive en mí»: el duelo abierto de los desplazados de La Guaira en Navidad",
-    "url": "https://talcualdigital.com/a-fondo/el-terremoto-vive-en-mi-el-duelo-abierto-de-los-desplazados-de-la-guaira-en-navidad/"
   }
 ]

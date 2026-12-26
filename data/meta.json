@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:24:44.032Z",
+  "updatedAt": "2026-12-26T06:24:38.006Z",
   "stats": {
     "maxMagnitude": 4.6,
     "aftershocks": 0,
@@ -19,12 +19,12 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhkr"
     },
     "deaths": {
-      "seenAt": "2026-12-26T00:24:44.032Z",
+      "seenAt": "2026-12-26T06:24:38.006Z",
       "source": "ONU/OCHA · ref. internacional (Wikipedia EN)",
       "url": "https://en.wikipedia.org/wiki/2026_Venezuela_earthquakes"
     },
     "injured": {
-      "seenAt": "2026-12-26T00:24:44.032Z",
+      "seenAt": "2026-12-26T06:24:38.006Z",
       "source": "ONU/OCHA · ref. internacional (Wikipedia EN)",
       "url": "https://en.wikipedia.org/wiki/2026_Venezuela_earthquakes"
     },
@@ -39,7 +39,7 @@
       "value": 23300,
       "source": "Tal Cual",
       "url": "https://talcualdigital.com/noticias/anova-policy-research-calcula-que-mas-de-34-000-personas-murieron-en-los-terremotos/",
-      "seenAt": "2026-12-26T00:24:44.032Z"
+      "seenAt": "2026-12-26T06:24:38.006Z"
     },
     "injured": {
       "value": 32038,
@@ -57,13 +57,13 @@
   "sources": {
     "usgs": 0,
     "reliefweb": 0,
-    "press": 7,
+    "press": 8,
     "wikipedia": 1,
     "funvisis": 20
   },
   "counts": {
-    "updates": 7,
-    "news": 7,
+    "updates": 8,
+    "news": 8,
     "quakes": 500
   }
 }

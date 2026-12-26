@@ -1,19 +1,5 @@
 [
   {
-    "sourceEs": "El Pitazo",
-    "sourceEn": "El Pitazo",
-    "date": "2026-12-25",
-    "conf": "med",
-    "titleEs": "Venezolanos honran en Nochebuena a víctimas de los terremotos en La Guaira",
-    "titleEn": "Venezolanos honran en Nochebuena a víctimas de los terremotos en La Guaira",
-    "sumEs": "Cobertura de El Pitazo sobre el sismo. Lee la nota completa en la fuente original.",
-    "sumEn": "Coverage from El Pitazo about the earthquake. Read the full story at the original source.",
-    "areas": [],
-    "needsEs": [],
-    "needsEn": [],
-    "url": "https://elpitazo.net/gran-caracas-2/venezolanos-honran-en-nochebuena-a-victimas-de-los-terremotos-en-la-guaira/"
-  },
-  {
     "sourceEs": "Efecto Cocuyo",
     "sourceEn": "Efecto Cocuyo",
     "date": "2026-12-25",
@@ -54,5 +40,61 @@
     "needsEs": [],
     "needsEn": [],
     "url": "https://efectococuyo.com/la-humanidad/la-resistencia-de-residencias-caribe-seis-meses-bajo-los-escombros-para-rescatar-el-ultimo-cuerpo/"
+  },
+  {
+    "sourceEs": "Tal Cual",
+    "sourceEn": "Tal Cual",
+    "date": "2026-12-25",
+    "conf": "med",
+    "titleEs": "En Fotos | La Guaira ilumina sus ruinas en Nochebuena por los caídos del sismo",
+    "titleEn": "En Fotos | La Guaira ilumina sus ruinas en Nochebuena por los caídos del sismo",
+    "sumEs": "Cobertura de Tal Cual sobre el sismo. Lee la nota completa en la fuente original.",
+    "sumEn": "Coverage from Tal Cual about the earthquake. Read the full story at the original source.",
+    "areas": [],
+    "needsEs": [],
+    "needsEn": [],
+    "url": "https://talcualdigital.com/noticias/en-fotos-la-guaira-ilumina-sus-ruinas-en-nochebuena-por-los-caidos-del-sismo/"
+  },
+  {
+    "sourceEs": "Tal Cual",
+    "sourceEn": "Tal Cual",
+    "date": "2026-12-25",
+    "conf": "med",
+    "titleEs": "Del mar en Tanaguarena al concreto de Ciudad Tiuna: rehacer la vida luego de los sismos",
+    "titleEn": "Del mar en Tanaguarena al concreto de Ciudad Tiuna: rehacer la vida luego de los sismos",
+    "sumEs": "Cobertura de Tal Cual sobre el sismo. Lee la nota completa en la fuente original.",
+    "sumEn": "Coverage from Tal Cual about the earthquake. Read the full story at the original source.",
+    "areas": [],
+    "needsEs": [],
+    "needsEn": [],
+    "url": "https://talcualdigital.com/a-fondo/del-mar-en-tanaguarena-al-concreto-de-ciudad-tiuna-rehacer-la-vida-luego-de-los-sismos/"
+  },
+  {
+    "sourceEs": "Tal Cual",
+    "sourceEn": "Tal Cual",
+    "date": "2026-12-25",
+    "conf": "med",
+    "titleEs": "Anova Policy Research calcula que más de 34.000 personas murieron en los terremotos",
+    "titleEn": "Anova Policy Research calcula que más de 34.000 personas murieron en los terremotos",
+    "sumEs": "Cobertura de Tal Cual sobre el sismo. Lee la nota completa en la fuente original.",
+    "sumEn": "Coverage from Tal Cual about the earthquake. Read the full story at the original source.",
+    "areas": [],
+    "needsEs": [],
+    "needsEn": [],
+    "url": "https://talcualdigital.com/noticias/anova-policy-research-calcula-que-mas-de-34-000-personas-murieron-en-los-terremotos/"
+  },
+  {
+    "sourceEs": "Runrun.es",
+    "sourceEn": "Runrun.es",
+    "date": "2026-12-25",
+    "conf": "med",
+    "titleEs": "Anova Research estima que cifra real de fallecidos en sismos de junio supera las 34 000 personas",
+    "titleEn": "Anova Research estima que cifra real de fallecidos en sismos de junio supera las 34 000 personas",
+    "sumEs": "Cobertura de Runrun.es sobre el sismo. Lee la nota completa en la fuente original.",
+    "sumEn": "Coverage from Runrun.es about the earthquake. Read the full story at the original source.",
+    "areas": [],
+    "needsEs": [],
+    "needsEn": [],
+    "url": "https://runrun.es/noticias/628634/anova-research-estima-que-cifra-real-de-fallecidos-en-sismos-de-junio-supera-las-34-000-personas/"
   }
 ]

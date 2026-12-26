@@ -1,5 +1,20 @@
 [
   {
+    "id": "fv-26-12-2026-05:31-9.54--72.62",
+    "time": "2026-12-26T09:31:00.000Z",
+    "mag": 2.3,
+    "depth": 23.8,
+    "lat": 9.54,
+    "lon": -72.62,
+    "place": "59 km al sur      de Machiques",
+    "url": "http://www.funvisis.gob.ve/recientes.php",
+    "dyfi": null,
+    "alert": null,
+    "tsunami": false,
+    "status": null,
+    "source": "FUNVISIS"
+  },
+  {
     "id": "fv-25-12-2026-23:40-10.79--62.36",
     "time": "2026-12-26T03:40:00.000Z",
     "mag": 3.1,
@@ -7477,21 +7492,6 @@
     "lat": 10.39,
     "lon": -64.91,
     "place": "37 km al noroeste de Puerto La Cruz",
-    "url": "http://www.funvisis.gob.ve/recientes.php",
-    "dyfi": null,
-    "alert": null,
-    "tsunami": false,
-    "status": null,
-    "source": "FUNVISIS"
-  },
-  {
-    "id": "fv-10-11-2026-22:49-10.61--66.97",
-    "time": "2026-11-11T02:49:00.000Z",
-    "mag": 2.2,
-    "depth": 13.5,
-    "lat": 10.61,
-    "lon": -66.97,
-    "place": "4 km al oeste    de La Guaira",
     "url": "http://www.funvisis.gob.ve/recientes.php",
     "dyfi": null,
     "alert": null,

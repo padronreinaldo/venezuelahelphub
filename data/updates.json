@@ -2,30 +2,16 @@
   {
     "sourceEs": "El Pitazo",
     "sourceEn": "El Pitazo",
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "conf": "med",
-    "titleEs": "Aparece Javier Adrián García, el rescatista de Topos Aztecas Venezuela que desapareció en Caracas",
-    "titleEn": "Aparece Javier Adrián García, el rescatista de Topos Aztecas Venezuela que desapareció en Caracas",
+    "titleEs": "Terremotos | Inician protocolos para implosión de residencias Costabella en Caraballeda",
+    "titleEn": "Terremotos | Inician protocolos para implosión de residencias Costabella en Caraballeda",
     "sumEs": "Cobertura de El Pitazo sobre el sismo. Lee la nota completa en la fuente original.",
     "sumEn": "Coverage from El Pitazo about the earthquake. Read the full story at the original source.",
     "areas": [],
     "needsEs": [],
     "needsEn": [],
-    "url": "https://elpitazo.net/regiones/aparece-javier-adrian-garcia-el-rescatista-de-topos-aztecas-venezuela-que-desaparecio-en-caracas/"
-  },
-  {
-    "sourceEs": "Efecto Cocuyo",
-    "sourceEn": "Efecto Cocuyo",
-    "date": "2026-12-27",
-    "conf": "med",
-    "titleEs": "Delcy Rodríguez anunció entrega de 3.355 viviendas nuevas para afectados por el doble terremoto",
-    "titleEn": "Delcy Rodríguez anunció entrega de 3.355 viviendas nuevas para afectados por el doble terremoto",
-    "sumEs": "Cobertura de Efecto Cocuyo sobre el sismo. Lee la nota completa en la fuente original.",
-    "sumEn": "Coverage from Efecto Cocuyo about the earthquake. Read the full story at the original source.",
-    "areas": [],
-    "needsEs": [],
-    "needsEn": [],
-    "url": "https://efectococuyo.com/la-humanidad/delcy-rodriguez-anuncio-entrega-de-3-355-viviendas-nuevas-para-afectados-por-el-doble-terremoto/"
+    "url": "https://elpitazo.net/gran-caracas-2/terremotos-inician-protocolos-para-implosion-de-residencias-costabella-en-caraballeda/"
   },
   {
     "sourceEs": "Runrun.es",
@@ -40,19 +26,5 @@
     "needsEs": [],
     "needsEn": [],
     "url": "https://runrun.es/noticias/628707/jorge-rodriguez-promete-vaciar-todos-los-campamentos-transitorios-para-el-31dic/"
-  },
-  {
-    "sourceEs": "Runrun.es",
-    "sourceEn": "Runrun.es",
-    "date": "2026-12-26",
-    "conf": "med",
-    "titleEs": "Brigada Topos Aztecas busca a rescatista Javier García en Caracas",
-    "titleEn": "Brigada Topos Aztecas busca a rescatista Javier García en Caracas",
-    "sumEs": "Cobertura de Runrun.es sobre el sismo. Lee la nota completa en la fuente original.",
-    "sumEn": "Coverage from Runrun.es about the earthquake. Read the full story at the original source.",
-    "areas": [],
-    "needsEs": [],
-    "needsEn": [],
-    "url": "https://runrun.es/noticias/628677/brigada-topos-aztecas-busca-a-rescatista-javier-garcia-en-caracas/"
   }
 ]

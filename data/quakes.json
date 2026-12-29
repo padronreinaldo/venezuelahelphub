@@ -1,5 +1,20 @@
 [
   {
+    "id": "fv-29-12-2026-17:53-12.31--64.27",
+    "time": "2026-12-29T21:53:00.000Z",
+    "mag": 3.5,
+    "depth": 35.3,
+    "lat": 12.31,
+    "lon": -64.27,
+    "place": "64 km al noreste  de Isla la Blanquilla",
+    "url": "http://www.funvisis.gob.ve/recientes.php",
+    "dyfi": null,
+    "alert": null,
+    "tsunami": false,
+    "status": null,
+    "source": "FUNVISIS"
+  },
+  {
     "id": "fv-29-12-2026-13:17-9.76--69.07",
     "time": "2026-12-29T17:17:00.000Z",
     "mag": 2.4,
@@ -7477,21 +7492,6 @@
     "lat": 9.05,
     "lon": -68.68,
     "place": "44 km al noroeste de El Baul",
-    "url": "http://www.funvisis.gob.ve/recientes.php",
-    "dyfi": null,
-    "alert": null,
-    "tsunami": false,
-    "status": null,
-    "source": "FUNVISIS"
-  },
-  {
-    "id": "fv-13-11-2026-15:42-10.65--66.95",
-    "time": "2026-11-13T19:42:00.000Z",
-    "mag": 1.8,
-    "depth": 7.7,
-    "lat": 10.65,
-    "lon": -66.95,
-    "place": "5 km al noroeste de La Guaira",
     "url": "http://www.funvisis.gob.ve/recientes.php",
     "dyfi": null,
     "alert": null,

@@ -1,30 +1,16 @@
 [
   {
-    "sourceEs": "El Pitazo",
-    "sourceEn": "El Pitazo",
+    "sourceEs": "Efecto Cocuyo",
+    "sourceEn": "Efecto Cocuyo",
     "date": "2026-12-28",
     "conf": "med",
-    "titleEs": "Terremotos | Inician protocolos para implosión de residencias Costabella en Caraballeda",
-    "titleEn": "Terremotos | Inician protocolos para implosión de residencias Costabella en Caraballeda",
-    "sumEs": "Cobertura de El Pitazo sobre el sismo. Lee la nota completa en la fuente original.",
-    "sumEn": "Coverage from El Pitazo about the earthquake. Read the full story at the original source.",
+    "titleEs": "Delcy Rodríguez vuelve a llamar al 3 de enero “agresión” en mensaje navideño a Fuerza Armada",
+    "titleEn": "Delcy Rodríguez vuelve a llamar al 3 de enero “agresión” en mensaje navideño a Fuerza Armada",
+    "sumEs": "Cobertura de Efecto Cocuyo sobre el sismo. Lee la nota completa en la fuente original.",
+    "sumEn": "Coverage from Efecto Cocuyo about the earthquake. Read the full story at the original source.",
     "areas": [],
     "needsEs": [],
     "needsEn": [],
-    "url": "https://elpitazo.net/gran-caracas-2/terremotos-inician-protocolos-para-implosion-de-residencias-costabella-en-caraballeda/"
-  },
-  {
-    "sourceEs": "Runrun.es",
-    "sourceEn": "Runrun.es",
-    "date": "2026-12-27",
-    "conf": "med",
-    "titleEs": "Jorge Rodríguez promete vaciar todos los campamentos transitorios para el #31Dic",
-    "titleEn": "Jorge Rodríguez promete vaciar todos los campamentos transitorios para el #31Dic",
-    "sumEs": "Cobertura de Runrun.es sobre el sismo. Lee la nota completa en la fuente original.",
-    "sumEn": "Coverage from Runrun.es about the earthquake. Read the full story at the original source.",
-    "areas": [],
-    "needsEs": [],
-    "needsEn": [],
-    "url": "https://runrun.es/noticias/628707/jorge-rodriguez-promete-vaciar-todos-los-campamentos-transitorios-para-el-31dic/"
+    "url": "https://efectococuyo.com/politica/delcy-rodriguez-vuelve-a-llamar-al-3-de-enero-agresion-en-mensaje-navideno-a-fuerza-armada/"
   }
 ]

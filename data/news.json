@@ -1,11 +1,29 @@
 [
   {
-    "source": "Runrun.es",
+    "source": "El Pitazo",
     "section": "Venezuela",
-    "date": "2026-12-29",
-    "img": "https://runrun.es/wp-content/uploads/2026/12/Edificio-Costa-Bella.-Caraballeda.-La-Guaira.-Demolicion.jpg",
-    "titleEs": "Suman 320 edificios demolidos en La Guaira tras implosión de Costa Bella en Caraballeda",
-    "titleEn": "Suman 320 edificios demolidos en La Guaira tras implosión de Costa Bella en Caraballeda",
-    "url": "https://runrun.es/noticias/628757/suman-320-edificios-demolidos-en-la-guaira-tras-implosion-de-costa-bella-en-caraballeda/"
+    "date": "2026-12-31",
+    "img": "https://elpitazo.net/wp-content/uploads/2026/12/mensaje-fin-ano-edmundo-gonzalez-urrutia.jpg",
+    "titleEs": "González Urrutia pidió elecciones para 2027 en su mensaje de fin de año",
+    "titleEn": "González Urrutia pidió elecciones para 2027 en su mensaje de fin de año",
+    "url": "https://elpitazo.net/politica/gonzalez-urrutia-espera-que-haya-elecciones-en-2027-publico-su-mensaje-de-fin-de-ano/"
+  },
+  {
+    "source": "El Pitazo",
+    "section": "Venezuela",
+    "date": "2026-12-31",
+    "img": "https://elpitazo.net/wp-content/uploads/2026/12/Ministro-Garces.jpg.webp",
+    "titleEs": "Ministerio de Transporte prevé recuperar segunda pista de Maiquetía al cierre del primer trimestre de 2027",
+    "titleEn": "Ministerio de Transporte prevé recuperar segunda pista de Maiquetía al cierre del primer trimestre de 2027",
+    "url": "https://elpitazo.net/ultimas-noticias/ministerio-de-transporte-preve-recuperar-segunda-pista-de-maiquetia-al-cierre-del-primer-trimestre-de-2027/"
+  },
+  {
+    "source": "Efecto Cocuyo",
+    "section": "Venezuela",
+    "date": "2026-12-31",
+    "img": "https://d29q9358y6twq3.cloudfront.net/wp-content/uploads/2026/12/31102950/a8eeb740-0315-11f2-86f1-53db17295282.jpg.webp",
+    "titleEs": "Por qué a Trump le será difícil replicar en Cuba el modelo de Venezuela",
+    "titleEn": "Por qué a Trump le será difícil replicar en Cuba el modelo de Venezuela",
+    "url": "https://efectococuyo.com/internacionales/por-que-a-trump-le-sera-dificil-replicar-en-cuba-el-modelo-de-venezuela/"
   }
 ]
